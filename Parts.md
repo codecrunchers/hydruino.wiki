@@ -31,6 +31,8 @@ SHT20 I2C Temperature &amp; Humidity Sensor (Waterproof Probe)
 ***
 
 [DC Mini Immersible Pump](https://www.mouser.ie/ProductDetail/dfrobot/fit0563/?qs=vdi0iO8H4N1ZbaY6gO4Uqg==&countrycode=DE&currencycode=EUR)
+![](https://www.mouser.ie/images/dfrobot/images/FIT0563_DSL.jpg)
+
 ***
 [Peristaltic Pump](https://www.mouser.ie/ProductDetail/adafruit/3910/?qs=byeeYqUIh0Okv%2fZQiXooFQ==&countrycode=DE&currencycode=EUR)
 
