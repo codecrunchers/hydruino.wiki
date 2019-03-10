@@ -2,7 +2,7 @@
 
 [hand Water ](https://www.hydroponic-gardens.com/how-to/hand-water/)
 
-[simple example ](http://www.simplyhydro.com/growing1.htm)
+[simple example ](http://www.simplyhydro.com/free3.htm)
 
 [Grow medium ](http://www.simplyhydro.com/growing1.htm)
 
