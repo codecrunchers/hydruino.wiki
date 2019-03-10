@@ -4,3 +4,5 @@
 
 [simple example ](http://www.simplyhydro.com/growing1.htm)
 
+[Grow medium ](http://www.simplyhydro.com/growing1.htm)
+
