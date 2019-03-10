@@ -6,3 +6,5 @@
 
 [Grow medium ](http://www.simplyhydro.com/growing1.htm)
 
+[nutrients](https://university.upstartfarmers.com/blog/choose-hydroponic-fertilizers)
+
