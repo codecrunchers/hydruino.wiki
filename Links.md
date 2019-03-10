@@ -8,3 +8,5 @@
 
 [nutrients](https://university.upstartfarmers.com/blog/choose-hydroponic-fertilizers)
 
+[Mycorrhizal/Fungi ](http://www.just4growers.com/stream/hydroponic-growing-techniques/mycorrhizal-fungi-in-hydroponics-questions-and-answers.aspx)
+
