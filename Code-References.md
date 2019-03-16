@@ -1,1 +1,1 @@
-(Peristaltic Pump)[https://teachmetomake.wordpress.com/how-to-use-a-transistor-as-a-switch/]
+[Peristaltic Pump](https://teachmetomake.wordpress.com/how-to-use-a-transistor-as-a-switch/)
