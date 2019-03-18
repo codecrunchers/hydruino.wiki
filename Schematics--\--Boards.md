@@ -1,1 +1,3 @@
-![Proto Board](/hydruino/wiki/sketches/HyrduinoProto_bb.png)
+![Proto Board](https://github.com/codecrunchers/hydruino/blob/master/wiki/sketches/HyrduinoProto_bb.png)
+
+      
