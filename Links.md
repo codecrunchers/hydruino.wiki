@@ -10,3 +10,5 @@
 
 [Mycorrhizal/Fungi ](http://www.just4growers.com/stream/hydroponic-growing-techniques/mycorrhizal-fungi-in-hydroponics-questions-and-answers.aspx)
 
+
+[Water Controller DFRobot Blog(https://www.dfrobot.com/blog-679.html)
