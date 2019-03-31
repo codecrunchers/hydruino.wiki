@@ -24,7 +24,7 @@ SHT20 I2C Temperature &amp; Humidity Sensor (Waterproof Probe)
 ![](https://www.mouser.ie/images/dfrobot/images/sen0227_SPL.jpg)
 ***
 
-[Relays](https://www.mouser.ie/ProductDetail/dfrobot/sen0244/?qs=W0yvOO0ixfHyUmHuEPwC1w==&countrycode=DE&currencycode=EUR)
+[SEN0244 TDS Water Quality Sensor](https://www.mouser.ie/ProductDetail/dfrobot/sen0244/?qs=W0yvOO0ixfHyUmHuEPwC1w==&countrycode=DE&currencycode=EUR)
 
 ![](https://www.mouser.ie/images/dfrobot/images/sen0244_SPL.jpg)
 
